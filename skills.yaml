@@ -21080,3 +21080,18 @@ skills:
   - business
   - analytics
   - productivity
+- id: kangqiaoliu-scientific-manuscript-audit-skills-scientific-manuscript-audit-skill-md
+  title: Scientific Manuscript Audit
+  description: Audit scientific manuscripts by mapping central claims to inspected evidence, classifying decision-relevant gaps, calibrating severity by recoverability, and producing an evidence-grounded revision or submission recommendation.
+  author: Kangqiao Liu
+  author_url: https://github.com/KangqiaoLiu
+  author_github: KangqiaoLiu
+  license: Apache-2.0
+  license_url: https://raw.githubusercontent.com/KangqiaoLiu/scientific-manuscript-audit/main/LICENSE
+  skill_url: https://github.com/KangqiaoLiu/scientific-manuscript-audit/tree/main/skills/scientific-manuscript-audit
+  skill_download_url: https://raw.githubusercontent.com/KangqiaoLiu/scientific-manuscript-audit/main/skills/scientific-manuscript-audit/SKILL.md
+  tags:
+  - research
+  - writing
+  - quality-assurance
+  - review
