@@ -21080,3 +21080,52 @@ skills:
   - business
   - analytics
   - productivity
+- id: vostride-agent-qa-skills-agent-qa-authoring-skill-md
+  title: Agent QA Authoring
+  description: Create, edit, validate, and run Agent QA tests, suites, and hooks with canonical IDs, schema-aware configuration, and MCP-first workflows.
+  author: Vostride
+  author_url: https://github.com/vostride
+  author_github: vostride
+  license: FSL-1.1-ALv2
+  license_url: https://raw.githubusercontent.com/vostride/agent-qa/main/LICENSE.md
+  skill_url: https://github.com/vostride/agent-qa/tree/main/skills/agent-qa-authoring
+  skill_download_url: https://github.com/vostride/agent-qa/tree/main/skills/agent-qa-authoring
+  tags:
+  - ai
+  - automation
+  - e2e-testing
+  - mobile
+  - testing
+  - web
+- id: vostride-agent-qa-skills-agent-qa-result-triage-skill-md
+  title: Agent QA Result Triage
+  description: Investigate failed Agent QA runs, inspect artifacts and logs, compare recent runs, and classify failures with evidence-backed next actions.
+  author: Vostride
+  author_url: https://github.com/vostride
+  author_github: vostride
+  license: FSL-1.1-ALv2
+  license_url: https://raw.githubusercontent.com/vostride/agent-qa/main/LICENSE.md
+  skill_url: https://github.com/vostride/agent-qa/tree/main/skills/agent-qa-result-triage
+  skill_download_url: https://github.com/vostride/agent-qa/tree/main/skills/agent-qa-result-triage
+  tags:
+  - ai
+  - debugging
+  - monitoring
+  - test-automation
+  - testing
+- id: vostride-agent-qa-skills-agent-qa-debug-fix-skill-md
+  title: Agent QA Debug Fix
+  description: Debug, patch, and verify failed Agent QA runs using MCP evidence, logs, artifacts, and focused local code changes.
+  author: Vostride
+  author_url: https://github.com/vostride
+  author_github: vostride
+  license: FSL-1.1-ALv2
+  license_url: https://raw.githubusercontent.com/vostride/agent-qa/main/LICENSE.md
+  skill_url: https://github.com/vostride/agent-qa/tree/main/skills/agent-qa-debug-fix
+  skill_download_url: https://github.com/vostride/agent-qa/tree/main/skills/agent-qa-debug-fix
+  tags:
+  - ai
+  - debugging
+  - development
+  - test-automation
+  - testing
